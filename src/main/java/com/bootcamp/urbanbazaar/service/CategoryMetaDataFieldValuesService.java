@@ -1,0 +1,12 @@
+package com.bootcamp.urbanbazaar.service;
+
+import com.bootcamp.urbanbazaar.dto.request.CategoryMetadataFieldValuesRequest;
+import com.bootcamp.urbanbazaar.dto.response.CategoryMetadataFieldValuesResponse;
+
+
+public interface CategoryMetaDataFieldValuesService {
+
+    CategoryMetadataFieldValuesResponse addNewCategoryFieldValue(CategoryMetadataFieldValuesRequest categoryMetadataFieldValuesRequest);
+
+    CategoryMetadataFieldValuesResponse updateCategoryFieldValue(CategoryMetadataFieldValuesRequest categoryMetadataFieldValuesRequest);
+}
